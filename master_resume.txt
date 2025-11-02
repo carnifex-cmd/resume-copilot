@@ -1,0 +1,74 @@
+Shardul Sawant
++91 9821951330 |  shardul855@gmail.com |  Personal Portfolio|  LinkedIn |  Github |
+
+Career Summary
+Fullstack Developer with 3+ years of experience in building scalable and high-performance web applications, including
+high-traffic platforms handling 2.5 million daily visits.
+
+Technical Skills
+Languages: JavaScript (ES6+), Python
+Frameworks: React.js, Vue.js, Express.js
+Backend & Databases: Node.js, Kafka, PostgreSQL
+Tools & Technologies: Git, GitLab, Docker, Webpack, Redux, CI/CD (GitLab CI),
+
+Experience
+WebMD - Software Engineer June 2022 – Present
+
+• WebMD Ads:
+
+∗ Developed and maintained responsive and interactive user interfaces by designing and building a React-based ads
+comparison tool, reducing manual testing efforts by 40%.
+
+∗ Implemented UI/UX design mockups into functional UI components and web-pages, ensuring cross-platform
+compatibility, which resulted in a 5% increase in newsletter subscriptions.
+
+∗ Integrated third-party REST APIs to enhance ad targeting and user personalization.
+∗ Developed a Node.js backend API to analyze Adobe Omniture ad tracking calls, providing actionable insights to the
+
+programmatic ads team for better targeting and campaign optimization.
+∗ Optimized client-side performance by introducing a viewport-based debounce system, improving ad load time by 400ms.
+
+• Medscape:
+
+∗ Led the development and maintenance of reusable Node.js and Express microservices for multiple platforms,
+resulting in a 30% improvement in scalability and reducing duplicated code across projects.
+
+∗ Implemented Server-Side Rendering (SSR) and backend caching to optimize website performance, boosting SEO
+ranking by 20% and improving page load speed by 15%.
+
+∗ Built and deployed RESTful APIs to ensure seamless data exchange between services, achieving 95% unit test
+coverage and enhancing system reliability and maintainability.
+
+∗ Integrated Kafka with newsletter APIs to enable asynchronous event processing, reducing processing delays and
+improving system responsiveness for high-volume data streams.
+
+Projects
+Echo Board | React.js, Firebase June 2025
+
+• Developed a personal audio message board to record, organize, and share voice notes with real-time storage using Firebase.
+
+• Implemented efficient state management and responsive UI in React, enhancing user experience and usability.
+
+• Ensured data persistence and real-time synchronization, improving reliability and minimizing data loss.
+
+MatchYourCode | MongoDB, Express.js, React, Node.js December 2024
+• Built a full-stack platform for practicing DSA via spaced repetition; designed RESTful APIs in Node.js.
+
+• Implemented user authentication and role-based access control, ensuring secure and personalized experiences.
+
+• Enhanced scalability through modular architecture, enabling seamless feature extensions.
+
+Spotify Song Shuffler | React, Chrome Extension, Spotify Web API, AI APIs March 2024
+• Created a Chrome Extension integrating Spotify Web API with AI APIs (Gemini, OpenAI) for personalized music
+recommendations using secure OAuth 2.0.
+
+• Optimized performance with lazy-loading and caching strategies, reducing load times by 30%.
+
+Additional Certifications
+• Machine Learning with Python — IBM & Coursera
+• Algorithmic Toolbox — University of California, San Diego & Coursera
+• Databases and SQL — IBM & Coursera
+
+Education
+University of Mumbai Mumbai, India
+Bachelor of Engineering in Computer Engineering Aug 2018 – May 2022

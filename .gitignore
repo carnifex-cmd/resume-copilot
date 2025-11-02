@@ -1,0 +1,4 @@
+# Ignore API keys and Python cache
+*.env
+__pycache__/
+.DS_Store

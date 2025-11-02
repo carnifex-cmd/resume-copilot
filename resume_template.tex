@@ -1,0 +1,269 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-3pt}\scshape\raggedright\large\bfseries 
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-15pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-15pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize} \vspace{-10pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Shardul Sawant} \\ \vspace{4pt}
+    \small \texttt{+}91 9821951330 $|$ 
+    \href{mailto:shardul855@gmail.com}{\faEnvelope\ \underline{shardul855@gmail.com}} $|$ 
+    \href{https://personal-website-psi-sepia.vercel.app/} {\faGlobe \
+    \underline{Personal Portfolio}}$|$ 
+    \href{https://www.linkedin.com/in/shardulsawant855}{\faLinkedin\ \underline{LinkedIn}} $|$
+    \href{https://github.com/carnifex-cmd} 
+    {\faGithub\ \underline{Github}} $|$
+    % \href{https://leetcode.com/u/Carnifex09/}
+    % {\faCode\ \underline{Leetcode}} 
+\end{center}
+
+%----------SUMMARY-------------
+\section{Career Summary}
+  \resumeSubHeadingListStart
+    \item{
+      % {Software Engineer with 2\texttt{+} years of experience in building responsive, scalable, and user-centric applications, including high-traffic platforms handling around 2.5 million daily visits. Experienced in working with Scrum teams to deliver seamless integration of technologies, ensuring optimized performance for applications that serve millions of users daily.}
+        {Fullstack Developer with 3\texttt{+}  years of experience in building scalable and high-performance web applications, including high-traffic platforms handling 2.5 million daily visits.}
+    }
+  \resumeSubHeadingListEnd
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript (ES6+), Python} \\
+     \textbf{Frameworks}{: React.js, Vue.js, Express.js} \\
+     \textbf{Backend \& Databases}{: Node.js, Kafka, PostgreSQL} \\
+     \textbf{Tools \& Technologies}{: Git, GitLab, Docker, Webpack, Redux, CI/CD (GitLab CI), } \\
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\itshape WebMD - \itshape Software Engineer}{June 2022 -- Present}
+      {\null}{\null}
+      \resumeItemListStart
+ \resumeItem{\textbf{WebMD Ads:}}
+  \resumeItemListStart
+    \resumeItem{Developed and maintained responsive and interactive user interfaces by designing and building a React-based ads comparison tool, reducing manual testing efforts by \textbf{40\%}.}
+    \resumeItem{Implemented UI/UX design mockups into functional UI components and web-pages, ensuring cross-platform compatibility, which resulted in a \textbf{5\% increase in newsletter subscriptions}.}
+    \resumeItem{Integrated third-party REST APIs to enhance ad targeting and user personalization.}
+    \resumeItem{Developed a \textbf{Node.js backend API} to analyze Adobe Omniture ad tracking calls, providing actionable insights to the programmatic ads team for better targeting and campaign optimization.}
+    \resumeItem{Optimized client-side performance by introducing a viewport-based debounce system, improving ad load time by \textbf{400ms}.}
+  \resumeItemListEnd
+
+\resumeItem{\textbf{Medscape: }}
+  \resumeItemListStart
+\resumeItem{Led the development and maintenance of reusable \textbf{Node.js and Express microservices} for multiple platforms, resulting in a \textbf{30\% improvement in scalability} and reducing duplicated code across projects.}
+
+\resumeItem{Implemented \textbf{Server-Side Rendering (SSR)} and backend caching to optimize website performance, boosting SEO ranking by \textbf{20\%} and improving page load speed by \textbf{15\%}.}
+
+\resumeItem{Built and deployed \textbf{RESTful APIs} to ensure seamless data exchange between services, achieving \textbf{95\% unit test coverage} and enhancing system reliability and maintainability.}
+
+\resumeItem{Integrated \textbf{Kafka} with newsletter APIs to enable asynchronous event processing, reducing processing delays and improving system responsiveness for high-volume data streams.}
+
+% \resumeItem{Collaborated in \textbf{Agile Scrum} teams by conducting code reviews and applying backend best practices, resulting in a \textbf{more modular and scalable architecture} across projects.}
+  \resumeItemListEnd
+
+     
+        
+
+
+
+
+
+
+
+% \resumeItem{\textbf{Unit Testing and Code Quality}: Enforced unit testing, achieving 95\% code coverage, ensuring code quality and reliability, and reducing potential bugs during deployment.}
+
+
+
+
+
+
+% \resumeItem{\textbf{Technical Documentation}: Authored and maintained detailed technical documentation for integration of various user identification APIs/Tags, systems workflows, and deployment processes for better knowledge transfer.}
+
+% \resumeItem{\textbf{Ads Framework Optimization}: Worked on optimizing the ads framework, improving performance by 20\% and driving higher ad revenue. Focused on INP improvements by removing redundant libraries and replacing axios calls with the fetch API, resulting in faster load times and better user experience.}
+
+% \resumeItem{\textbf{Mentoring and Skill Development}: Mentored junior developers under WebMD Helios Program, fostering skill development and knowledge sharing, contributing to team success.}
+
+% \resumeItem{\textbf{Software Solutions Development}: Developed scalable, secure software solutions based on technical specifications, ensuring timely delivery within budget and exceeding quality expectations.}
+
+% \resumeItem{\textbf{Agile Practices Participation}: Participated in Agile practices, including sprint planning, daily stand-ups, and retrospectives, thus contributing to efficient project delivery.}
+
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+% %-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: JavaScript, Python} \\
+%      \textbf{Frameworks}{: Vue.js, React} \\
+%      \textbf{Backend technologies}{: Node.js, FastAPI, MongoDB} \\
+%      \textbf{Tools and other technologies}{: Gitlab, VS Code, Docker, Webpack, Git} \\
+%      \textbf{Collaboration Tools}{: JIRA, Agile methodologies}
+%     }}
+%  \end{itemize}
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Echo Board} $|$ \emph{React.js, Firebase}} {June 2025}
+\resumeItemListStart
+\resumeItem{Developed a personal audio message board to record, organize, and share voice notes with real-time storage using \textbf{Firebase}.}
+\resumeItem{Implemented efficient state management and responsive UI in \textbf{React}, enhancing user experience and usability.}
+\resumeItem{Ensured data persistence and real-time synchronization, improving reliability and minimizing data loss.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{MatchYourCode} $|$ \emph{MongoDB, Express.js, React, Node.js}} {December 2024}
+\resumeItemListStart
+\resumeItem{Built a full-stack platform for practicing DSA via spaced repetition; designed RESTful APIs in \textbf{Node.js}.}
+\resumeItem{Implemented user authentication and role-based access control, ensuring secure and personalized experiences.}
+\resumeItem{Enhanced scalability through modular architecture, enabling seamless feature extensions.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Spotify Song Shuffler} $|$ \emph{React, Chrome Extension, Spotify Web API, AI APIs}} {March 2024}
+\resumeItemListStart
+\resumeItem{Created a Chrome Extension integrating \textbf{Spotify Web API} with AI APIs (Gemini, OpenAI) for personalized music recommendations using secure \textbf{OAuth 2.0}.}
+\resumeItem{Optimized performance with lazy-loading and caching strategies, reducing load times by \textbf{30\%}.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+%-------CERTIFICATIONS--------
+\section{Additional Certifications}
+    \begin{itemize}[leftmargin=0.27in, label=\scriptsize\textbullet, itemsep=0pt, parsep=0pt]
+      \small\item \textbf{Machine Learning with Python — IBM} \& Coursera
+      \item \textbf{Algorithmic Toolbox} — University of California, San Diego \& Coursera
+      \item \textbf{Databases and SQL} — IBM \& Coursera
+      % \item Cybersecurity Essentials — Cisco Networking Academy
+    \end{itemize}
+  
+
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Mumbai}{Mumbai, India}
+      {Bachelor of Engineering in Computer Engineering }{Aug 2018 -- May 2022}
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}
